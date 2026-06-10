@@ -1,5 +1,6 @@
 import { LitElement, css, html } from "lit";
 import { customElement } from "lit/decorators.js";
+import "./halo-dial";
 
 @customElement("halo-panel")
 export class HaloPanel extends LitElement {
@@ -42,7 +43,7 @@ export class HaloPanel extends LitElement {
 
       <div class="panel">
 
-          <h1>HALO PANEL</h1>
+          <halo-dial size="250"></halo-dial>
 
       </div>
 
